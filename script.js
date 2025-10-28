@@ -24,6 +24,15 @@ if (hamburger) {
   });
 }
 
+// Close menu when clicking outside (mobile)
+document.addEventListener('click', (e) => {
+  if (navList.classList.contains('active') && 
+      !navList.contains(e.target) && 
+      !hamburger.contains(e.target)) {
+    navList.classList.remove('active');
+  }
+});
+
 // ===========================
 // 🌙 NAVBAR FADE-IN ON SCROLL
 // ===========================
@@ -44,7 +53,6 @@ const yearEl = document.getElementById('year');
 if (yearEl) {
   yearEl.textContent = new Date().getFullYear();
 }
-
 
 // Email format check
 function isValidEmail(email) {

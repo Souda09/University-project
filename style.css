@@ -81,6 +81,9 @@ body {
   opacity: 1 !important;
   font-size: 18px;
 }
+.icon-btn i {
+  vertical-align: middle;
+}
 
 .icon-btn:hover i {
   color: var(--accent-2);
@@ -126,6 +129,10 @@ body {
 
 /* Mobile Nav */
 @media (max-width: 768px) {
+  .navbar {
+    padding: 12px 20px;
+  }
+
   .nav-links {
     display: none;
     flex-direction: column;
@@ -137,6 +144,7 @@ body {
     border-radius: 8px;
     width: 200px;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    z-index: 1000;
   }
 
   .nav-links.active {
@@ -146,7 +154,40 @@ body {
   .hamburger {
     display: flex;
   }
+
+  /* Navigation links hide karo mobile mein */
+  .nav-menu {
+    display: none;
+  }
+
+  /* Icons show rahenge mobile mein */
+  .icon-btn:not(.hamburger) {
+    display: block;
+  }
 }
+
+@media (max-width: 480px) {
+  .navbar {
+    padding: 12px 16px;
+  }
+  
+  .logo {
+    font-size: 18px;
+  }
+  
+  .right {
+    gap: 8px;
+  }
+  
+  .icon-btn {
+    padding: 6px 8px;
+  }
+  
+  .icon-btn i {
+    font-size: 16px;
+  }
+}
+
 /* === FOOTER === */
 footer {
   background: #f6f4e7;
