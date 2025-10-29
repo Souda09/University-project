@@ -88,6 +88,11 @@ th {
   display: inline-block; /* ensures the anchor behaves like a button */
   transition: all 0.3s ease;
 }
+.btn-custom:hover {
+  background-color: #fff !important;
+  color: #252525 !important;
+  transform: scale(1.05);
+}
 
 
  
